@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedaleando con Energía</title>
+    <style>
+        body {
+            background-color: #f4fff4;
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header img {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+        header h1 {
+            font-family: 'Goudy Stout', cursive;
+            font-size: 32px;
+            margin: 0;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 5px;
+        }
+        section {
+            padding: 40px 20px;
+        }
+        h2 {
+            font-family: 'Goudy Stout', cursive;
+            color: #1b5e20;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        p, li {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.6;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li::before {
+            content: "✔ ";
+            color: green;
+        }
+        .cuadro {
+            background-color: #e6ffe6;
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .producto-img img {
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+        .precio {
+            font-size: 30px;
+            color: #2e7d32;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        .boton {
+            display: inline-block;
+            background-color: #43a047;
+            color: white;
+            padding: 15px 35px;
+            margin-top: 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .boton:hover {
+            background-color: #2e7d32;
+            transform: scale(1.05);
+        }
+        .vision-mision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1000px;
+            margin: auto;
+            text-align: left;
+        }
+        .vision-mision div {
+            background-color: #e6ffe6;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+        }
+        .vision-mision h3 {
+            color: #2e7d32;
+            font-family: 'Goudy Stout', cursive;
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 16px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo Pedaleando con Energía">
+    <h1>Pedaleando con Energía</h1>
+    <p>Innovación sostenible para un planeta más limpio</p>
+</header>
+
+<section>
+    <div class="cuadro">
+        <div class="producto-img">
+            <img src="dinamo.jpeg" alt="Dínamo ecológico">
+        </div>
+        <p class="precio">$92.000 COP</p>
+        <h2>¿Qué es?</h2>
+        <p>Un producto diseñado para generar energía mientras pedaleas, reemplazando alternativas contaminantes. 
+           Hecho con materiales reciclados, biodegradables y de bajo impacto ambiental.</p>
+    </div>
+</section>
+
+<section>
+    <div class="cuadro">
+        <h2>Características</h2>
+        <ul>
+            <li>Fabricado con materias primas sostenibles</li>
+            <li>Ideal para el uso cotidiano</li>
+            <li>Innovador, eficiente y práctico</li>
+            <li>Totalmente compatible con la economía circular</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="cuadro">
+        <h2>Beneficios</h2>
+        <ul>
+            <li>Reduce desechos plásticos y tóxicos</li>
+            <li>Disminuye gases contaminantes</li>
+            <li>Protege el agua y la biodiversidad</li>
+            <li>Impulsa la economía circular</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="cuadro">
+        <h2>Impacto Social</h2>
+        <ul>
+            <li>Promueve educación ambiental</li>
+            <li>Inspira innovación en jóvenes y comunidades</li>
+            <li>Fomenta responsabilidad empresarial</li>
+            <li>Apoya el cambio cultural hacia el consumo responsable</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Nuestra Esencia</h2>
+    <div class="vision-mision">
+        <div>
+            <h3>🌍 Visión</h3>
+            <p>Ser líderes en soluciones energéticas sostenibles, transformando el esfuerzo humano en energía limpia 
+               y contribuyendo al cuidado del medio ambiente en Colombia y el mundo.</p>
+        </div>
+        <div>
+            <h3>💡 Misión</h3>
+            <p>Diseñar y ofrecer productos ecológicos innovadores que aprovechen la energía de manera eficiente, 
+               educando y motivando a las comunidades hacia un consumo más responsable y consciente.</p>
+        </div>
+    </div>
+</section>
+
+<section style="text-align: center;">
+    <a href="#" class="boton">Comprar Ahora</a>
+</section>
+
+<footer>
+    <p><strong>Contáctanos:</strong></p>
+    <p>📞 +57 3229150306 | +57 3244984242 | +57 3053085788</p>
+</footer>
+
+</body>
+</html>
